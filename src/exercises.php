@@ -38,6 +38,9 @@ echo __DIR__
         <div id="exercise-player-container">
           <!-- alphaTab stuff goes here -->
         </div>
+
+	<script type="module">
+	</script>
       </div>
     </div>
   </body>
