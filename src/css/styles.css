@@ -1,0 +1,90 @@
+.title {
+  font-size: 4rem;
+  text-align: center;
+  color: darkslategrey;
+  margin-bottom: 12px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  margin-bottom: 8px;
+  height: 100px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header button {
+  padding: 10px 20px;
+}
+
+h1 {
+  font-size: 3rem;
+  color: darkslategrey;
+}
+
+button {
+  background-color: cadetblue;
+  text-decoration: none;
+  color: white;
+}
+
+#exercise-container {
+  border: 2px solid darkslategray;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  height: 75vh;
+}
+
+#exercise-list {
+  border: 2px solid darkslategray;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 4px 4px;
+  margin: 10px 10px;
+}
+
+#exercise-body {
+  padding: 4px 4px;
+  margin: 10px 10px;
+  border: 2px solid darkslategray;
+}
+
+.exercise-button {
+  border-radius: 4px;
+  font-size: 1.5rem;
+  margin: 4px 8px;
+  padding: 4px;
+}
+
+.title-navigation-container {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  text-align: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.navigation-button {
+  background-color: cadetblue;
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  display: inline-block;
+  padding: 10px 50px;
+  border-radius: 4px;
+  margin: 4px 8px;
+  font-size: 1.5rem;
+  border: none;
+  width: 100px;
+}
